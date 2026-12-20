@@ -6,14 +6,6 @@
 
 English: adds a working “Open parent folder and select” context-menu action for Markdown folder links in DeepSeek Harness Desktop on Windows.
 
-## 安装前后对比
-
-| 安装前 | 安装后 |
-| --- | --- |
-| ![安装前：右键文件夹链接时，原有的“在文件夹显示”为灰色、无法点击](docs/before.png) | ![安装后：菜单顶部出现可用的“打开所在文件夹并选中”](docs/after.png) |
-
-两张图都是 DSH Desktop `0.3.0-rc.4` 在 Windows 下的实际右键菜单截图：左图是安装前的“备份文件夹”链接，右图是启用本插件后的文件夹链接。
-
 ## 解决什么问题
 
 - DSH 内置的文件右键菜单只接受普通文件。对文件夹链接，它仍然显示“在文件夹显示”等条目，但条目禁用、无法触发。
@@ -50,7 +42,6 @@ English: adds a working “Open parent folder and select” context-menu action 
 - [locale/zh.json](./locale/zh.json)、[locale/en.json](./locale/en.json) — 插件管理页显示的名称和说明
 - [icon.svg](./icon.svg) — 插件图标
 - [cordis.patch.yml](./cordis.patch.yml) — 本地 bundle 插入声明
-- [docs/before.png](./docs/before.png)、[docs/after.png](./docs/after.png) — 安装前、安装后的右键菜单截图
 
 ## 许可
 
