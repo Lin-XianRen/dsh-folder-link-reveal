@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="folder-link-reveal-folder" x1="7" y1="9" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#71B8FF"/>
+      <stop offset="1" stop-color="#355DE0"/>
+    </linearGradient>
+    <linearGradient id="folder-link-reveal-front" x1="6" y1="15" x2="30" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8ACBFF"/>
+      <stop offset="1" stop-color="#4375F0"/>
+    </linearGradient>
+  </defs>
+  <path d="M5.5 11.4A2.4 2.4 0 0 1 7.9 9h6.05c.64 0 1.25.25 1.7.7l1.95 1.94c.45.45 1.06.7 1.7.7h8.8a2.4 2.4 0 0 1 2.4 2.4v2.02H5.5V11.4Z" fill="url(#folder-link-reveal-folder)"/>
+  <path d="M5.5 16.4a2 2 0 0 1 2-2h21a2 2 0 0 1 2 2v8.2a2.4 2.4 0 0 1-2.4 2.4H7.9a2.4 2.4 0 0 1-2.4-2.4v-8.2Z" fill="url(#folder-link-reveal-front)"/>
+  <path d="M19.3 22.4h5.1m0 0-2.6-2.6m2.6 2.6-2.6 2.6" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

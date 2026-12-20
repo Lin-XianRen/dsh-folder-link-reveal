@@ -1,0 +1,3 @@
+- insert:
+    - id: folder-link-reveal
+      name: '@local/folder-link-reveal'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Folder links: reveal in Explorer",
+    "description": "Adds a working right-click action for folder links that opens the parent folder and selects it, including legacy Windows drive paths with a leading slash."
+  }
+}
